@@ -1,1 +1,7 @@
-Welcome to the climate-justice wiki!
+This repository is to support the Climate Justice Project at North Seattle College.
+
+https://northseattle.edu/climate-justice
+
+The resources here are available to students, faculty, or any member of the public who supports the goals of the project. Collaborators are welcome! If you have questions or wish to collaborate, please contact me at:
+
+[Robert.Bunge@seeattlecolleges.edu](mailto:Robert.Bunge@seeattlecolleges.edu)
