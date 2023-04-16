@@ -44,7 +44,7 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 * https://www.calpers.ca.gov/page/investments/sustainable-investments-program/esg-integration
 
-[https://www.esgthereport.com/what-is-a-sustainability-audit/](https://www.esgthereport.com/what-is-a-sustainability-audit/)
+[What is a Sustainability Audit?](https://www.esgthereport.com/what-is-a-sustainability-audit/)
 
 https://www.aboutamazon.com/planet
 
