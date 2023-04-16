@@ -8,7 +8,7 @@ Detail:
 
 [United Nations Department of Economic and Social Affairs Sustainable Development](https://sdgs.un.org/)
 
-https://www.sasb.org/
+[SASB Standards](https://www.sasb.org/)
 
 
 https://www.greenbuildermedia.com/blog/the-importance-of-technology-in-esg-investing
