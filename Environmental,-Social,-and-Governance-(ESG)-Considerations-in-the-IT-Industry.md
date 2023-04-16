@@ -36,7 +36,7 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 [The Impact of ESG Factors on the Performance of Information Technology Companies](https://www.sciencedirect.com/science/article/pii/S1877050922000412)
 
-https://harborviewadvisors.com/news-insights/esg-enormous-opportunity-for-enabling-tech-as-ethics-and-profitability-align
+[ESG: Enormous Opportunity for Enabling Tech as Ethics and Profitability Align](https://harborviewadvisors.com/news-insights/esg-enormous-opportunity-for-enabling-tech-as-ethics-and-profitability-align)
 
 * https://www.morningstar.com/articles/1039219/our-new-rating-measures-a-stocks-esg-risk
 
