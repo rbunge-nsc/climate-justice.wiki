@@ -46,6 +46,6 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 [What is a Sustainability Audit?](https://www.esgthereport.com/what-is-a-sustainability-audit/)
 
-https://www.aboutamazon.com/planet
+[Amazon: Our Planet](https://www.aboutamazon.com/planet)
 
 https://sasjabeslik.medium.com/how-sustainable-is-amazon-an-esg-analysis-of-the-retail-giant-e8b07cc8a8eb
