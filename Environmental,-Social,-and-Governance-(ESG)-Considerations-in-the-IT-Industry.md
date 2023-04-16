@@ -48,4 +48,4 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 [Amazon: Our Planet](https://www.aboutamazon.com/planet)
 
-https://sasjabeslik.medium.com/how-sustainable-is-amazon-an-esg-analysis-of-the-retail-giant-e8b07cc8a8eb
+[How Sustainable is Amazon? An ESG Analysis of the Retail Giant](https://sasjabeslik.medium.com/how-sustainable-is-amazon-an-esg-analysis-of-the-retail-giant-e8b07cc8a8eb)
