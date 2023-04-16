@@ -16,3 +16,6 @@ To be a change agent on a problem so vast as global climate, you will need to am
 
 [Bildung: Cultivating WellBeing via Education and Development](https://www.psychologytoday.com/us/blog/theory-knowledge/202007/bildung-cultivating-wellbeing-education-and-development)
 * The "bildung" approach advocated by Lene Rachel Anderson empowers citizens for civic engagement.
+
+[Cultural Evolution](https://openwa.pressbooks.pub/worldciv/chapter/cultural-evolution/)
+This is a very "big picture" essay I wrote recently about long term social change. 
