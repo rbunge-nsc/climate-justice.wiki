@@ -26,7 +26,7 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 [How The Tech Industry Can Shape ESG 2.0](https://www.forbes.com/sites/forbestechcouncil/2022/08/04/how-the-tech-industry-can-shape-esg-20/)
 
-* https://www.barrons.com/articles/sec-tighten-rules-esg-funds-51653498277
+* [SEC to Tighten Rules on Funds Labeling Themselves as ESG](https://www.barrons.com/articles/sec-tighten-rules-esg-funds-51653498277)
 
 * [Tech Companies Come Together on Climate-Related Disclosures](https://corpgov.law.harvard.edu/2021/07/01/tech-companies-come-together-on-climate-related-disclosures/)
 
