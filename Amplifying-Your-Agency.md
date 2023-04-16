@@ -6,6 +6,11 @@ To be a change agent on a problem so vast as global climate, you will need to am
 
 [Protecting the Salish Sea](https://www.re-sources.org/program/salish-sea/)
 
+[Puyallup Tribe: Water Quality](http://puyallup-tribe.com/fisheries/waterquality.html)
+
+[Muckleshoot Tribe](https://www.wearemuckleshoot.org/muckleshoot-today)
+* See the section on Sustainability
+
 ### Global
 
 [Top 23 Global Nonprofits Protecting the Environment](https://donorbox.org/nonprofit-blog/20-global-nonprofits-environment)
