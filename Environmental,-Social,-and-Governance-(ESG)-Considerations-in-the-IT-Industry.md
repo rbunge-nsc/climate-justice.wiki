@@ -2,16 +2,13 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 [The Vital Role of Technology in ESG Investing](https://www.spiceworks.com/tech/tech-general/guest-article/the-vital-role-of-technology-in-esg-investing/)
 
-Detail:
+* [5 Ways Organizations Can Improve Their Green Footprint in 2021 and Beyond](https://www.spiceworks.com/tech/it-strategy/articles/five-ways-business-can-improve-green-footprint/)
 
-[5 Ways Organizations Can Improve Their Green Footprint in 2021 and Beyond](https://www.spiceworks.com/tech/it-strategy/articles/five-ways-business-can-improve-green-footprint/)
+* [United Nations Department of Economic and Social Affairs Sustainable Development](https://sdgs.un.org/)
 
-[United Nations Department of Economic and Social Affairs Sustainable Development](https://sdgs.un.org/)
+* [SASB Standards](https://www.sasb.org/)
 
-[SASB Standards](https://www.sasb.org/)
-
-
-https://www.greenbuildermedia.com/blog/the-importance-of-technology-in-esg-investing
+* [The Importance of Technology in ESG Investing](https://www.greenbuildermedia.com/blog/the-importance-of-technology-in-esg-investing)
 
 Detail: 
 
