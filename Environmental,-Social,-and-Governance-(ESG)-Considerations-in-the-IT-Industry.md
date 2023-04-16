@@ -34,8 +34,6 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 * [Task Force on Climate-related Financial Disclosures](https://www.fsb-tcfd.org/)
 
-[The Impact of ESG Factors on the Performance of Information Technology Companies](https://www.sciencedirect.com/science/article/pii/S1877050922000412)
-
 [ESG: Enormous Opportunity for Enabling Tech as Ethics and Profitability Align](https://harborviewadvisors.com/news-insights/esg-enormous-opportunity-for-enabling-tech-as-ethics-and-profitability-align)
 
 * [The Impact of ESG Factors on the Performance of Information Technology Companies](https://www.sciencedirect.com/science/article/pii/S1877050922000412)
