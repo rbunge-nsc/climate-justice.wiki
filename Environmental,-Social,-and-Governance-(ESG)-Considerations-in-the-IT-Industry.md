@@ -4,7 +4,7 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 Detail:
 
-[5 Ways Organizations Can Improve Their Green Footprint in 2021 and Beyond](5 Ways Organizations Can Improve Their Green Footprint in 2021 and Beyond)
+[5 Ways Organizations Can Improve Their Green Footprint in 2021 and Beyond](https://www.spiceworks.com/tech/it-strategy/articles/five-ways-business-can-improve-green-footprint/)
 
 https://sdgs.un.org/
 
