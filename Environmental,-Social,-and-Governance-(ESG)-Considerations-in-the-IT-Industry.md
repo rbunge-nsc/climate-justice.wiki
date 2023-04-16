@@ -34,7 +34,7 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 * https://www.fsb-tcfd.org/
 
-https://www.sciencedirect.com/science/article/pii/S1877050922000412
+[The Impact of ESG factors on the performance of Information Technology Companies](https://www.sciencedirect.com/science/article/pii/S1877050922000412)
 
 https://harborviewadvisors.com/news-insights/esg-enormous-opportunity-for-enabling-tech-as-ethics-and-profitability-align
 
