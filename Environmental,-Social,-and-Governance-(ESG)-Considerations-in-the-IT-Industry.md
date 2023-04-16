@@ -38,6 +38,8 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 [ESG: Enormous Opportunity for Enabling Tech as Ethics and Profitability Align](https://harborviewadvisors.com/news-insights/esg-enormous-opportunity-for-enabling-tech-as-ethics-and-profitability-align)
 
+* [The Impact of ESG Factors on the Performance of Information Technology Companies](https://www.sciencedirect.com/science/article/pii/S1877050922000412)
+
 * [Our New Rating Measures a Stock's ESG Risk](https://www.morningstar.com/articles/1039219/our-new-rating-measures-a-stocks-esg-risk)
 
 * [Integrating ESG Into Morningstar's Equity Research: A User's Guide](https://www.morningstar.com/content/dam/marketing/shared/pdfs/Research/Integrating_ESG_Into_Morningstar_Equity_Research_Oct_2020.pdf?cid=RED_RES0002)
