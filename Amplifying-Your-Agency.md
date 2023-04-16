@@ -19,3 +19,6 @@ To be a change agent on a problem so vast as global climate, you will need to am
 
 [Cultural Evolution](https://openwa.pressbooks.pub/worldciv/chapter/cultural-evolution/)
 * This is a very "big picture" essay I wrote recently about long term social change. 
+
+[Social Systems](https://openwa.pressbooks.pub/worldciv/chapter/social-systems/)
+* This is a glossary of systems terms used by me and by authors like Lene Rachel Anderson.
