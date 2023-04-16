@@ -40,7 +40,7 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 * https://www.morningstar.com/articles/1039219/our-new-rating-measures-a-stocks-esg-risk
 
-* https://www.morningstar.com/content/dam/marketing/shared/pdfs/Research/Integrating_ESG_Into_Morningstar_Equity_Research_Oct_2020.pdf?cid=RED_RES0002
+* [Integrating ESG Into Morningstar's Equity Research: A User's Guide](https://www.morningstar.com/content/dam/marketing/shared/pdfs/Research/Integrating_ESG_Into_Morningstar_Equity_Research_Oct_2020.pdf?cid=RED_RES0002)
 
 * https://www.calpers.ca.gov/page/investments/sustainable-investments-program/esg-integration
 
