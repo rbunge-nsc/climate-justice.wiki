@@ -42,7 +42,7 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 * [Integrating ESG Into Morningstar's Equity Research: A User's Guide](https://www.morningstar.com/content/dam/marketing/shared/pdfs/Research/Integrating_ESG_Into_Morningstar_Equity_Research_Oct_2020.pdf?cid=RED_RES0002)
 
-* https://www.calpers.ca.gov/page/investments/sustainable-investments-program/esg-integration
+* [CalPERS Environmental, Social & Governance Integration](https://www.calpers.ca.gov/page/investments/sustainable-investments-program/esg-integration)
 
 [What is a Sustainability Audit?](https://www.esgthereport.com/what-is-a-sustainability-audit/)
 
