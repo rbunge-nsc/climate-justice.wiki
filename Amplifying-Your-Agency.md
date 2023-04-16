@@ -1,4 +1,4 @@
-To be a change agent on a problem so vast as global climate, you will need to amplify your agency. That is, you need to find ways to make your personal actions resonate at a larger scale than just yourself. To do this, it will help to connect to organizations that share your goals. Also, it will be helpful to learn one or more social change theories to help guide your actions. Here are a few resources for each of these. 
+To be a change agent on a problem so vast as global climate, you will need to amplify your agency. That is, you need to find ways to make your personal actions resonate at a larger scale than just yourself. To do this, it will help to connect with organizations that share your goals. Also, it will be helpful to learn one or more social change theories to help guide your actions. Here are a few resources for each of these. 
 
 ## Environmental Organizations
 
