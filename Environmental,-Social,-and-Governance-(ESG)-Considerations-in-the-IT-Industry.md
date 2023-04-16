@@ -26,8 +26,6 @@ https://www.techtarget.com/searchcio/feature/10-key-ESG-and-sustainability-trend
 
 https://www.forbes.com/sites/forbestechcouncil/2022/08/04/how-the-tech-industry-can-shape-esg-20/?sh=28cb51945af9
 
-Details:
-
 * https://www.barrons.com/articles/sec-tighten-rules-esg-funds-51653498277
 
 * https://corpgov.law.harvard.edu/2021/07/01/tech-companies-come-together-on-climate-related-disclosures/
