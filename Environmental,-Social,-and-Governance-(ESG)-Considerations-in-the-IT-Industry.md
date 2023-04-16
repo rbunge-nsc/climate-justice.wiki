@@ -6,7 +6,7 @@ Detail:
 
 [5 Ways Organizations Can Improve Their Green Footprint in 2021 and Beyond](https://www.spiceworks.com/tech/it-strategy/articles/five-ways-business-can-improve-green-footprint/)
 
-https://sdgs.un.org/
+[United Nations Department of Economic and Social Affairs Sustainable Development](https://sdgs.un.org/)
 
 https://www.sasb.org/
 
