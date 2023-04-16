@@ -4,6 +4,8 @@ To be a change agent on a problem so vast as global climate, you will need to am
 
 ### Salish Sea
 
+[Protecting the Salish Sea](https://www.re-sources.org/program/salish-sea/)
+
 ### Global
 
 ## Social Change
