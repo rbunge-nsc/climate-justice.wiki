@@ -24,7 +24,7 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 * https://www.techtarget.com/searchcio/feature/Why-companies-should-be-sustainable-and-how-IT-can-help
 
-https://www.forbes.com/sites/forbestechcouncil/2022/08/04/how-the-tech-industry-can-shape-esg-20/?sh=28cb51945af9
+[How The Tech Industry Can Shape ESG 2.0](https://www.forbes.com/sites/forbestechcouncil/2022/08/04/how-the-tech-industry-can-shape-esg-20/)
 
 * https://www.barrons.com/articles/sec-tighten-rules-esg-funds-51653498277
 
