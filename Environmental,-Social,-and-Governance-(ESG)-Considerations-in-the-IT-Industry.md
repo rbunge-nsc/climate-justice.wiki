@@ -10,7 +10,7 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 [The Importance of Technology in ESG Investing](https://www.greenbuildermedia.com/blog/the-importance-of-technology-in-esg-investing)
 
-* https://www.workiva.com/solutions/esg-reporting
+* [Workiva](https://www.workiva.com/solutions/esg-reporting)
 
 * [Conservice](https://esg.conservice.com/esg-solutions/esg-software/)
 
