@@ -14,7 +14,7 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 * https://esg.conservice.com/esg-solutions/esg-software/
 
-* https://benchmarkdigital.com/
+* [Benchmark](https://benchmarkdigital.com/)
 
 * [OneTrust](https://www.onetrust.com/)
 
