@@ -20,7 +20,7 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 [10 Key ESG and Sustainability Trends, Ideas for Companies](https://www.techtarget.com/searchcio/feature/10-key-ESG-and-sustainability-trends-for-business-IT)
 
-* [ESG for IT: How CIOs Can Drive environmental Sustainability](https://www.techtarget.com/searchcio/feature/How-CIOs-and-IT-can-drive-environmental-sustainability)
+* [ESG for IT: How CIOs Can Drive Environmental Sustainability](https://www.techtarget.com/searchcio/feature/How-CIOs-and-IT-can-drive-environmental-sustainability)
 
 * [Why Companies Should be Sustainable and How IT Can Help](https://www.techtarget.com/searchcio/feature/Why-companies-should-be-sustainable-and-how-IT-can-help)
 
