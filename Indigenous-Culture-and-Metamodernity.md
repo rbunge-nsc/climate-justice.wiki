@@ -1,1 +1,1 @@
-Andersen, L.R. (2019). Metamodernity: Meaning and hope for a complex world. Nordic Buildung.
+Andersen, L.R. (2019). _Metamodernity: Meaning and hope for a complex world_. Nordic Buildung.
