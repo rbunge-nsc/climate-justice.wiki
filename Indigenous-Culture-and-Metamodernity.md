@@ -20,3 +20,5 @@ In the Americas, Mesoamerican and Andean peoples were developing their own versi
 
 ### References
 Andersen, L.R. (2019). _Metamodernity: Meaning and hope for a complex world_. Nordic Buildung.
+
+[Axial Age](https://en.wikipedia.org/wiki/Axial_Age)
