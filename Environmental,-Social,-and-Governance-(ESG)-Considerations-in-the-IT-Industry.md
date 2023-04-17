@@ -12,7 +12,7 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 * https://www.workiva.com/solutions/esg-reporting
 
-* https://esg.conservice.com/esg-solutions/esg-software/
+* [Conservice](https://esg.conservice.com/esg-solutions/esg-software/)
 
 * [Benchmark](https://benchmarkdigital.com/)
 
