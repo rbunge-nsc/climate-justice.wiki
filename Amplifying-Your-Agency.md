@@ -15,6 +15,10 @@ To be a change agent on a problem so vast as global climate, you will need to am
 
 [State of the Salish Sea Report](https://salishsea.wwu.edu/state-salish-sea-report)
 
+### Shellfish
+
+[Washington Shellfish Initiative](https://www.fisheries.noaa.gov/west-coast/aquaculture/washington-shellfish-initiative)
+
 ### Global
 
 [Top 23 Global Nonprofits Protecting the Environment](https://donorbox.org/nonprofit-blog/20-global-nonprofits-environment)
