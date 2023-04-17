@@ -21,7 +21,7 @@ In the Americas, Mesoamerican and Andean peoples were developing their own versi
 ### Modern Code
 "Industrialized nation states with science, universal human rights and democracy" (Andersen, 2019, p. 23)
 
-United States history starts with early modern colonists establishing what eventually become the paradigmatic modern society. Indigenous culture was viewed mostly as an obstacle by the colonists, although the colonists also borrowed many indigenous practices. Although the United States is in many ways the most modern nation, post-modern code in the form of religion continues to be a living force in the US, more so than in most other modern nations. US settlers tried to convert indigenous to Axial religions (pre-modern) or to secular scientific world views (modern). 
+United States history starts with early modern colonists establishing what eventually become the paradigmatic modern society. Indigenous culture was viewed mostly as an obstacle by the colonists, although the colonists also borrowed many indigenous practices. Although the United States is in many ways the most modern nation, pre-modern code in the form of religion continues to be a living force in the US, more so than in most other modern nations. US settlers tried to convert indigenous peoples to Axial religions (pre-modern) or to secular scientific world views (modern). 
 
 ### Postmodern Code
 "Stable and prosperous industrialized societies confronted with a multicultural world and realizing that all truth is context-bound, which leads to an intellectual, often ironic deconstruction of the previous codes and what they represent." (Andersen, 2019, p. 23)
