@@ -22,7 +22,7 @@ Information Technology students may wish to consider Environmental, Social, and 
 
 * https://www.techtarget.com/searchcio/feature/How-CIOs-and-IT-can-drive-environmental-sustainability
 
-* https://www.techtarget.com/searchcio/feature/Why-companies-should-be-sustainable-and-how-IT-can-help
+* [Why Companies Should be Sustainable and How IT Can Help](https://www.techtarget.com/searchcio/feature/Why-companies-should-be-sustainable-and-how-IT-can-help)
 
 [How The Tech Industry Can Shape ESG 2.0](https://www.forbes.com/sites/forbestechcouncil/2022/08/04/how-the-tech-industry-can-shape-esg-20/)
 
