@@ -23,6 +23,10 @@ To be a change agent on a problem so vast as global climate, you will need to am
 
 [Clean Water Resources for Residents](https://snohomishcountywa.gov/1206/Clean-Water-Resources-for-Residents)
 
+### Climate Monitoring
+
+[Washington State Climate Mapping](https://www.washington.edu/news/2023/04/18/qa-county-scale-climate-mapping-tool-helps-washington-agencies-prepare-for-the-future/?utm_source=UW_News_Subscribers&utm_medium=email&utm_campaign=UW_Today_lead&mkt_tok=NTI3LUFIUi0yNjUAAAGLPYKsAYSOEX1GTgw0SevpJGAbCgl1cTEgLUyxq9l7VJmBIyAnnWZH1Hf0d3yuz2ouy4MM2Yx1l_9sEACs-nk06V5qWGYGglOcDWNYfpvjZw)
+
 ### Global
 
 [Top 23 Global Nonprofits Protecting the Environment](https://donorbox.org/nonprofit-blog/20-global-nonprofits-environment)
