@@ -18,6 +18,8 @@ Anderson, L. R. (2019). _Metamodernity: Meaning and hope in a complex world_. No
 
 Braudel, F. (1993). _A History of Civilizations_. Penguin. 
 
+Gebser, J. (trans. 1985). _The Ever-Present Origin_. Ohio University Press.
+
 Hochachka, G. (2019). On matryoshkas and meaning-making: Understanding the plasticity of climate change. _Global Environmental Change_. 57(101917). [https://doi.org/10.1016/j.gloenvcha.2019.05.001](https://doi.org/10.1016/j.gloenvcha.2019.05.001). 
 
 Vervaeke, J. (2019). Awakening from the meaning crisis. https://www.youtube.com/watch?v=54l8_ewcOlY
