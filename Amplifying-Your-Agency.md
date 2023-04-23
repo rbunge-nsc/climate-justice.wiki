@@ -31,6 +31,8 @@ To be a change agent on a problem so vast as global climate, you will need to am
 
 [Top 23 Global Nonprofits Protecting the Environment](https://donorbox.org/nonprofit-blog/20-global-nonprofits-environment)
 
+[A Call for Global Organizing](https://www.youtube.com/watch?v=aUZ26eoLdkE)
+
 ## Social Change
 
 [How Each Generation Experiences Climate Warming Differently](https://medium.com/the-new-climate/how-each-generation-experiences-climate-warming-differently-936a9de2874d)
