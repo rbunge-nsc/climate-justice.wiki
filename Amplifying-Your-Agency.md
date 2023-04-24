@@ -48,6 +48,9 @@ To be a change agent on a problem so vast as global climate, you will need to am
 [Pedagogy of Hope](https://www.pedagogy4change.org/paulo-freire-pedagogy-of-hope/)
 * An introduction to the teaching methods of Paulo Freire
 
+[Disruptive Pedagogy](https://hybridpedagogy.org/disruptive-pedagogy-and-the-practice-of-freedom/)
+* Overview of bell hooks
+
 [Cultural Evolution](https://openwa.pressbooks.pub/worldciv/chapter/cultural-evolution/)
 * This is a very "big picture" essay I wrote recently about long term social change. 
 
