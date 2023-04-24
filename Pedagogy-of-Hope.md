@@ -1,4 +1,4 @@
-Recently I posted the passage below on Lene Rachel Andersen's [Global Buildung Network](https://www.globalbildung.net/) site. Lene got right back to me and agreed it was a good idea. Below are quoted from the education authors I mention in the post. My goal with all of these is to orchestrate and concretize a method for exploring difficult issues like climate change in an atmosphere of hope.
+Recently I posted the passage below on Lene Rachel Andersen's [Global Buildung Network](https://www.globalbildung.net/) site. Lene got right back to me and agreed it was a good idea. Below are quotes from the education authors I mention in the post. My goal with all of these is to orchestrate and concretize a method for exploring difficult issues like climate change in an atmosphere of hope.
 
 ### How about a Pedagogy of Hope? That's really what I'm here for ...
 
