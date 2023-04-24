@@ -15,6 +15,8 @@ To be a change agent on a problem so vast as global climate, you will need to am
 
 [State of the Salish Sea Report](https://salishsea.wwu.edu/state-salish-sea-report)
 
+[Salmon Restoration](https://www.seattletimes.com/seattle-news/environment/60-million-coming-to-wa-for-salmon-recovery/?mkt_tok=NTI3LUFIUi0yNjUAAAGLUhvqu8PJibzonoWkJ-1ilb4IE5BwLOZr7qikeF0orl_EkmV3SjUCMx1zRTUYYSXdO1gmPb1Pji_60zV-q60W_5Fu-5_Hatt_vyag-qfeYQ)
+
 ### Shellfish
 
 [Washington Shellfish Initiative](https://www.fisheries.noaa.gov/west-coast/aquaculture/washington-shellfish-initiative)
