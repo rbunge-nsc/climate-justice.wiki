@@ -45,6 +45,9 @@ To be a change agent on a problem so vast as global climate, you will need to am
 [What is Bildung and How Does it Relate to ALE?](https://eaea.org/wp-content/uploads/2021/09/What-is-bildung.pdf)
 * A longer paper by Lene Rachel Andersen. ALE is "Adult Learning & Education". 
 
+[Pedagogy of Hope](https://www.pedagogy4change.org/paulo-freire-pedagogy-of-hope/)
+* An introduction to the teaching methods of Paulo Freire
+
 [Cultural Evolution](https://openwa.pressbooks.pub/worldciv/chapter/cultural-evolution/)
 * This is a very "big picture" essay I wrote recently about long term social change. 
 
