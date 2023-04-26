@@ -35,6 +35,8 @@ To be a change agent on a problem so vast as global climate, you will need to am
 
 [A Call for Global Organizing](https://www.youtube.com/watch?v=aUZ26eoLdkE)
 
+[Climate Solutions Exchange](https://www.washington.edu/news/2023/04/24/new-york-climate-exchange/?utm_source=UW_News_Subscribers&utm_medium=email&utm_campaign=UW_Today_lead&mkt_tok=NTI3LUFIUi0yNjUAAAGLXGj299tWGpzuDpiSlZCn4BXhzonwZyRAna1KsJoZ91g-KdTMDqNvEJ--8jDn7YjQUGtdJGhVQ5C2rsAFKcijjW_ssWRe6JxG2nC2g3lA5w)
+
 ## Social Change
 
 [How Each Generation Experiences Climate Warming Differently](https://medium.com/the-new-climate/how-each-generation-experiences-climate-warming-differently-936a9de2874d)
