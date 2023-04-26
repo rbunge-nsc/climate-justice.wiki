@@ -14,4 +14,6 @@ Bob: "About 6 months ago I started reading bell hooks, _Teaching to Transgress_.
 "Hope is important because it can make the present moment less difficult to bear. If we believe that tomorrow will be better, we can bear a hardship today." 
 
 ### Lene Rachel Andersen
-"Using metamodernity as a filter through which to see the world and as a template, we can create, among other things, new and appropriate education, politics, and institutions for our societies of the 21st century. A vision such as this may even give hope. 
+"Using metamodernity as a filter through which to see the world and as a template, we can create, among other things, new and appropriate education, politics, and institutions for our societies of the 21st century. A vision such as this may even give hope.
+
+"One aspect is our understanding of the world that we are a part of and the vulnerability of the eco-systems, another aspect is the moral courage to change personal behavior and to also get involved politically and socially in making changes" - posted on Global Buildung Network 4/25/23 
