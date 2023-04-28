@@ -57,6 +57,7 @@ To be a change agent on a problem so vast as global climate, you will need to am
 * An appreciation of Thich Nhat Hahn at the time of his passing by a teacher. 
 
 [An Eastern Perspective](https://resonancepath.com/an-acupuncture-treatment-for-climate-change/)
+* Relates acupuncture and qigong to climate change.
 
 [Cultural Evolution](https://openwa.pressbooks.pub/worldciv/chapter/cultural-evolution/)
 * This is a very "big picture" essay I wrote recently about long term social change. 
