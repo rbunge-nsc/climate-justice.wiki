@@ -47,6 +47,9 @@ To be a change agent on a problem so vast as global climate, you will need to am
 [What is Bildung and How Does it Relate to ALE?](https://eaea.org/wp-content/uploads/2021/09/What-is-bildung.pdf)
 * A longer paper by Lene Rachel Andersen. ALE is "Adult Learning & Education". 
 
+[Metamodern Pedagogy](https://www.tandfonline.com/doi/full/10.1080/13562517.2022.2151835)
+* Explains how metamodern pedagogy contrasts with modern pedagogy (the banking model) and postmodern pedagogy (critical pedagogy).
+
 [Pedagogy of Hope](https://www.pedagogy4change.org/paulo-freire-pedagogy-of-hope/)
 * An introduction to the teaching methods of Paulo Freire
 
