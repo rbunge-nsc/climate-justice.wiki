@@ -11,7 +11,7 @@ Metamodernity as defined by Lene Rachel Andersen orchestrates five different sta
 ### Indigenous Code
 "Stone Age hunter-gathers, pastoral nomads and the earliest agriculture". (Andersen, 2019, p. 23)
 
-10,000 years ago all or our ancestors were indigenous. They lived in small scale communities very close to nature. Coast Salish peoples maintained this lifestyle in a pure form until about 300 years ago. Other peoples went through one or more of the other stages on continents such as Europe, Asia, and Africa. 
+10,000 years ago all of our ancestors were indigenous. They lived in small scale communities very close to nature. Coast Salish peoples maintained this lifestyle in a pure form until about 300 years ago. Other peoples went through one or more of the other stages on continents such as Europe, Asia, and Africa. 
 
 ### Pre-Modern Code
 "Bronze and Iron Ages with city states and empires" (Andersen, 2019, p. 23)
